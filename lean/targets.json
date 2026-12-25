@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-072803-0B11-SunQuarticHalfSumCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4ca2425785a11d40fc861bb31892940058ebc2b069f035cc61286c7b03149969",
+      "source": {
+        "revision": "5e4e14cb55b5eb16ddfcf4a5df0f089d5a5ef4f6",
+        "path": "README.md",
+        "sha256": "696613334963d49399ec817abdeea241abb7310122c8a5b93fc2af2f0c92602c",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349661, revision sixty-eight, lines two through five, first hundred counts. Line twenty-seven gives the starting index.",
+        "prior_credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. They do not give the exact counts."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nFor $1\\le n\\le100$ the counts, in order, are as follows.\n\n$(a(1),\\ldots,a(10))=(1,3,3,2,4,5,2,2,4,5)$  \n$(a(11),\\ldots,a(20))=(6,4,3,6,4,1,6,7,4,6)$  \n$(a(21),\\ldots,a(30))=(8,5,1,4,6,10,10,3,6,10)$  \n$(a(31),\\ldots,a(40))=(2,3,8,6,10,10,5,6,4,5)$  \n$(a(41),\\ldots,a(50))=(12,14,6,5,9,6,2,3,6,12)$  \n$(a(51),\\ldots,a(60))=(14,7,5,8,2,7,14,6,9,9)$  \n$(a(61),\\ldots,a(70))=(5,9,4,2,10,15,7,7,8,7)$  \n$(a(71),\\ldots,a(80))=(3,5,5,7,14,5,9,9,1,4)$  \n$(a(81),\\ldots,a(90))=(11,8,11,13,7,13,7,2,11,17)$  \n$(a(91),\\ldots,a(100))=(12,8,5,6,7,5,7,11,12,8)$",
+          "title": "Sun’s counts for a fourth power and a half sum",
+          "value": "These counts test the whole set of representations at each small input."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $a(n)$ 表示满足下式的非负整数有序四元组 $(x,y,z,w)$ 的个数。\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\n当 $1\\le n\\le100$ 时，计数按下标递增依次为\n\n$(a(1),\\ldots,a(10))=(1,3,3,2,4,5,2,2,4,5)$  \n$(a(11),\\ldots,a(20))=(6,4,3,6,4,1,6,7,4,6)$  \n$(a(21),\\ldots,a(30))=(8,5,1,4,6,10,10,3,6,10)$  \n$(a(31),\\ldots,a(40))=(2,3,8,6,10,10,5,6,4,5)$  \n$(a(41),\\ldots,a(50))=(12,14,6,5,9,6,2,3,6,12)$  \n$(a(51),\\ldots,a(60))=(14,7,5,8,2,7,14,6,9,9)$  \n$(a(61),\\ldots,a(70))=(5,9,4,2,10,15,7,7,8,7)$  \n$(a(71),\\ldots,a(80))=(3,5,5,7,14,5,9,9,1,4)$  \n$(a(81),\\ldots,a(90))=(11,8,11,13,7,13,7,2,11,17)$  \n$(a(91),\\ldots,a(100))=(12,8,5,6,7,5,7,11,12,8)$",
+          "title": "孙智伟的四次幂与半和表示数",
+          "value": "这道题要求对每个小整数的所有表示准确计数。"
+        }
+      }
+    }
+  }
 }
