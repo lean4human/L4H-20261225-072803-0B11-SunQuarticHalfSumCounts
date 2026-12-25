@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "domain",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "The right-associated product has exactly four fields, each of type Nat, hence all four entries are nonnegative.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "order",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "Lean destructures one tuple into four distinct positional entries. The exponent positions and square positions are preserved.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "twice",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "Doubling the original exact rational identity gives the displayed natural-number equality, and that equality forces an even numerator.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "size",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "Nodup prevents duplicating one valid ordered tuple. The list length then gives exactly the requested numerical count.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "complete",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "Both implications of the membership equivalence are required. Every listed tuple is genuine and every genuine tuple is listed.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "offset",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "Fin data.length ranges over zero-based list indices. Adding one maps index zero to input one and the last index to one hundred.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "early",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "The first thirty-three integers match the source S line, in order, starting with the count for input one.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "middle",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "The next thirty-one integers match the source T line without a gap or a repeated boundary term.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "late",
+      "conclusion": "The proposed target gives the exact number of satisfying ordered tuples at the specified indices.",
+      "definitions": "The concluding thirty-six integers match the source U line, with the last count eight at input one hundred.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "For the table, every one of the one hundred valid indices is checked with the corresponding witness list.",
+      "scope_and_credit": "Zhi-Wei Sun is credited for the frozen OEIS entry. The draft checks the listed exact counts.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "440999946eab28bda95014e501741eb878002d66338b3165dbb021510970d57b",
+  "repository": "lean4human/L4H-20261225-072803-0B11-SunQuarticHalfSumCounts",
+  "reviewer_operation": "site-review-rA9TyQqdeAkKEAdBpj_h7tq_sqhqMLnJAlHDDhZSvOE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The checks jointly cover the exact natural-number tuple predicate, the list cardinality and membership requirements, the one-based offset, and all three consecutive blocks of data in the assigned edition.",
+  "source_digest": "696613334963d49399ec817abdeea241abb7310122c8a5b93fc2af2f0c92602c",
+  "target_id": "proposition"
+}

@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w",
+      "id": "order",
+      "lean_fragment": "let (x, y, z, w) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^4 + y^2 + (z^2 + 4^w)/2",
+      "id": "twice",
+      "lean_fragment": "2 * n = 2 * x ^ 4 + 2 * y ^ 2 + z ^ 2 + 4 ^ w",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "size",
+      "lean_fragment": "ts.Nodup ∧ ts.length = v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "complete",
+      "lean_fragment": "t ∈ ts ↔ sunHalfSum n t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "offset",
+      "lean_fragment": "∀ i : Fin data.length, sunExact (i.val + 1) (data.get i)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1,3,3,2,4,5,2,2,4,5,6,4,3,6,4,1,6,7,4,6,8,5,1,4,6,10,10,3,6,10,2,3,8,",
+      "id": "early",
+      "lean_fragment": "1,3,3,2,4,5,2,2,4,5,6,4,3,6,4,1,6,7,4,6,8,5,1,4,6,10,10,3,6,10,2,3,8,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "6,10,10,5,6,4,5,12,14,6,5,9,6,2,3,6,12,14,7,5,8,2,7,14,6,9,9,5,9,4,2,",
+      "id": "middle",
+      "lean_fragment": "6,10,10,5,6,4,5,12,14,6,5,9,6,2,3,6,12,14,7,5,8,2,7,14,6,9,9,5,9,4,2,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "10,15,7,7,8,7,3,5,5,7,14,5,9,9,1,4,11,8,11,13,7,13,7,2,11,17,12,8,5,6,7,5,7,11,12,8",
+      "id": "late",
+      "lean_fragment": "10,15,7,7,8,7,3,5,5,7,14,5,9,9,1,4,11,8,11,13,7,13,7,2,11,17,12,8,5,6,7,5,7,11,12,8",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5e4e14cb55b5eb16ddfcf4a5df0f089d5a5ef4f6",
+  "reading": {
+    "en": {
+      "contribution": "These counts test the whole set of representations at each small input.",
+      "credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. They do not give the exact counts.",
+      "motivation": "Two consecutive inputs can have the same number of representations even when their witnesses differ.",
+      "statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nFor $1\\le n\\le100$ the counts, in order, are as follows.\n\n$(a(1),\\ldots,a(10))=(1,3,3,2,4,5,2,2,4,5)$  \n$(a(11),\\ldots,a(20))=(6,4,3,6,4,1,6,7,4,6)$  \n$(a(21),\\ldots,a(30))=(8,5,1,4,6,10,10,3,6,10)$  \n$(a(31),\\ldots,a(40))=(2,3,8,6,10,10,5,6,4,5)$  \n$(a(41),\\ldots,a(50))=(12,14,6,5,9,6,2,3,6,12)$  \n$(a(51),\\ldots,a(60))=(14,7,5,8,2,7,14,6,9,9)$  \n$(a(61),\\ldots,a(70))=(5,9,4,2,10,15,7,7,8,7)$  \n$(a(71),\\ldots,a(80))=(3,5,5,7,14,5,9,9,1,4)$  \n$(a(81),\\ldots,a(90))=(11,8,11,13,7,13,7,2,11,17)$  \n$(a(91),\\ldots,a(100))=(12,8,5,6,7,5,7,11,12,8)$",
+      "title": "Sun’s counts for a fourth power and a half sum"
+    },
+    "zh": {
+      "contribution": "这道题要求对每个小整数的所有表示准确计数。",
+      "credit": "孙智伟给出数表并提出猜想。Jakeybakeypants 写出了等式两边同乘二的表述。Smaran Reddy Damugatla 报告了有限范围的计算结果。teeverc 和 para1lel 证明了有限范围内表示的存在性。这些结果没有给出每个数的准确表示次数。",
+      "motivation": "两个相邻整数的表示数可能相同，即使对应的四元组完全不同。",
+      "statement": "对每个正整数 $n$，令 $a(n)$ 表示满足下式的非负整数有序四元组 $(x,y,z,w)$ 的个数。\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\n当 $1\\le n\\le100$ 时，计数按下标递增依次为\n\n$(a(1),\\ldots,a(10))=(1,3,3,2,4,5,2,2,4,5)$  \n$(a(11),\\ldots,a(20))=(6,4,3,6,4,1,6,7,4,6)$  \n$(a(21),\\ldots,a(30))=(8,5,1,4,6,10,10,3,6,10)$  \n$(a(31),\\ldots,a(40))=(2,3,8,6,10,10,5,6,4,5)$  \n$(a(41),\\ldots,a(50))=(12,14,6,5,9,6,2,3,6,12)$  \n$(a(51),\\ldots,a(60))=(14,7,5,8,2,7,14,6,9,9)$  \n$(a(61),\\ldots,a(70))=(5,9,4,2,10,15,7,7,8,7)$  \n$(a(71),\\ldots,a(80))=(3,5,5,7,14,5,9,9,1,4)$  \n$(a(81),\\ldots,a(90))=(11,8,11,13,7,13,7,2,11,17)$  \n$(a(91),\\ldots,a(100))=(12,8,5,6,7,5,7,11,12,8)$",
+      "title": "孙智伟的四次幂与半和表示数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-072803-0B11-SunQuarticHalfSumCounts",
+  "review_scope": {
+    "boundary_cases": "The list starts at input one and ends at input one hundred.",
+    "correspondence": {
+      "conclusion": "The exact number of quadruples of each input equals the corresponding entry.",
+      "correspondence": "Clearing the denominator by doubling both sides preserves the rational equality and forces an even numerator. There is no rounded division. Raising four to exponent zero gives one. The list of tuples has no repetitions and includes exactly the satisfying tuples. List index zero corresponds to the first positive integer. The length requirement records the exact count.",
+      "definitions": "All four variables range independently over the nonnegative integers, including zero for the exponent. Count ordered quadruples.",
+      "hypotheses": "The first hundred positive integers.",
+      "reviewer": "site-review-rA9TyQqdeAkKEAdBpj_h7tq_sqhqMLnJAlHDDhZSvOE",
+      "scope": "The list starts at input one and ends at input one hundred.",
+      "source_statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nFor $1\\le n\\le100$ the counts, in order, are as follows.\n\n$(a(1),\\ldots,a(10))=(1,3,3,2,4,5,2,2,4,5)$  \n$(a(11),\\ldots,a(20))=(6,4,3,6,4,1,6,7,4,6)$  \n$(a(21),\\ldots,a(30))=(8,5,1,4,6,10,10,3,6,10)$  \n$(a(31),\\ldots,a(40))=(2,3,8,6,10,10,5,6,4,5)$  \n$(a(41),\\ldots,a(50))=(12,14,6,5,9,6,2,3,6,12)$  \n$(a(51),\\ldots,a(60))=(14,7,5,8,2,7,14,6,9,9)$  \n$(a(61),\\ldots,a(70))=(5,9,4,2,10,15,7,7,8,7)$  \n$(a(71),\\ldots,a(80))=(3,5,5,7,14,5,9,9,1,4)$  \n$(a(81),\\ldots,a(90))=(11,8,11,13,7,13,7,2,11,17)$  \n$(a(91),\\ldots,a(100))=(12,8,5,6,7,5,7,11,12,8)$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "All four variables range independently over the nonnegative integers, including zero for the exponent. Count ordered quadruples.",
+    "nonvacuity": "Input one has the tuple with first two entries zero, third entry one and exponent zero.",
+    "preparer": "site-publication-5e4e14cb55b5eb16ddfcf4a5df0f089d5a5ef4f6",
+    "reviewer": "site-review-rA9TyQqdeAkKEAdBpj_h7tq_sqhqMLnJAlHDDhZSvOE",
+    "source_sha256": "696613334963d49399ec817abdeea241abb7310122c8a5b93fc2af2f0c92602c",
+    "target_digest": "4ca2425785a11d40fc861bb31892940058ebc2b069f035cc61286c7b03149969"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349661, revision sixty-eight, lines two through five, first hundred counts. Line twenty-seven gives the starting index.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. They do not give the exact counts.",
+    "revision": "5e4e14cb55b5eb16ddfcf4a5df0f089d5a5ef4f6",
+    "sha256": "696613334963d49399ec817abdeea241abb7310122c8a5b93fc2af2f0c92602c"
+  },
+  "source_digest": "696613334963d49399ec817abdeea241abb7310122c8a5b93fc2af2f0c92602c",
+  "sources": {
+    "README.md": {
+      "sha256": "696613334963d49399ec817abdeea241abb7310122c8a5b93fc2af2f0c92602c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunHalfSum (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (x, y, z, w) := t\n  2 * n = 2 * x ^ 4 + 2 * y ^ 2 + z ^ 2 + 4 ^ w\n\ndef sunExact (n v : Nat) : Prop :=\n  ∃ ts : List (Nat × Nat × Nat × Nat), ts.Nodup ∧ ts.length = v ∧\n    ∀ t : Nat × Nat × Nat × Nat, t ∈ ts ↔ sunHalfSum n t\n\ndef wishpool_target_prop : Prop :=\n  let data : List Nat :=\n    [1,3,3,2,4,5,2,2,4,5,6,4,3,6,4,1,6,7,4,6,8,5,1,4,6,10,10,3,6,10,2,3,8,\n     6,10,10,5,6,4,5,12,14,6,5,9,6,2,3,6,12,14,7,5,8,2,7,14,6,9,9,5,9,4,2,\n     10,15,7,7,8,7,3,5,5,7,14,5,9,9,1,4,11,8,11,13,7,13,7,2,11,17,12,8,5,6,7,5,7,11,12,8]\n  ∀ i : Fin data.length, sunExact (i.val + 1) (data.get i)\n",
+    "state": "preparing",
+    "target_digest": "4ca2425785a11d40fc861bb31892940058ebc2b069f035cc61286c7b03149969"
+  },
+  "target_id": "proposition"
+}
